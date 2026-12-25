@@ -1,5 +1,7 @@
 # The Lyapunov exponent of a randomly switched pair of stable planar systems is unimodal in the switching rate
 
+Zenodo: [doi:10.5281/zenodo.24064350](https://doi.org/10.5281/zenodo.24064350) (all versions).
+
 Yitzchak Shmalo
 
 Paper: [paper/main.pdf](paper/main.pdf) (source [paper/main.tex](paper/main.tex)).
